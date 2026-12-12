@@ -1,113 +1,191 @@
 
-html {
-    scroll-behavior: smooth;
-}
-
-.header {
-    background-color: fffedb;
-    height: 20px;
-}
-
-.title {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
-
-.logo {
-    align-items: center;
-    background-color: #fff903;
-    margin: 0;
-    padding: 10px;
-    text-align: center;
-}
-
-.logo2 img {
-    height: 60px;
-}
-
-.logo img {
-    height: 100px;
-}
-
-
-
-.menu {
-    align-items: center;
-    background-color: #fff903;
-    margin: 0;
-    padding: 10px;
-    text-align: center;
-    position: sticky;
-    top: 0;
-    padding-left: 37px; 
-}
-
-.menu table td {
-    width: fit-content;
-    border: none;
-}
-
-.MenuWhitespace {
-    width: 500px;
-}
-
-
-.menu a {
-    color: black;
-    padding: 10px;
-    text-decoration: none;
-    margin-right: 5px;
-    margin-left: 5px;
-    padding-left: 10px;
-    padding-right: 10px;
-    font-size: 22px;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-.menu a:hover {
-    background-color: rgba(175, 175, 37, 0.616);
-    text-decoration: underline;
-    border-style: inset;
-    border-color: black;
-    border-width: 0.1px;
-}
-
-
-.banner {
-    width: fit-content;
-    height: auto;
-    margin-top: 20px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.banner img {
-    width: 100%;
-    height: 600px;
-    object-fit: cover;
-    border-style: solid;
-    border-width: 5px;
+html { 
+    scroll-behavior: smooth; 
 }
 
 body {
-    background-color: #fffedb;
+    margin: 0;
+    background-color: white;
+    font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    height: 102px;
+    padding: 0 23px;
+    background-color: #ffe100d2;
+}
+
+.welkom {
+    text-align: center;
+    padding: 20px 20px 0;
+}
+
+
+.logo {
+    align-self: flex-start;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 204px;
+    height: 272px;
+    padding-top: 20px;
+    background-color: #ffe100d2;
+    clip-path: polygon(0 0, 100% 0, 100% 81%, 50% 100%, 0 81%);   /* sorry but had to ask claude to do this one 😭 */
+}
+
+.logo-mannetje { 
+    height: 155px; 
+    max-width: 90%; 
+    object-fit: contain; 
+}
+
+.logo-naam { 
+    width: 186px; 
+    margin-top: 5px; 
+}
+
+
+
+.menu nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.menu nav a {
+    padding: 5px 12px;
+    color: black;
+    text-decoration: none;
+    font-family: 'Berlin Sans FB Demi', 'Berlin Sans FB', 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+}
+
+
+
+.banner {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+
+
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 75px;
+    padding: 14px 13px 40px 33px;
+}
+
+h2 {
+    margin: 0 0 10px;
+    padding-left: 14px;
+    color: #8f800eb4;
+    font-family: 'Berlin Sans FB Demi', 'Berlin Sans FB', 'Fredoka', sans-serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.kalender ul {
+    list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.footer {
-    background-color: black;
+.kalender li {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 14px;
+    padding: 11px 32px 11px 14px;
+    border-radius: 28px;
+    background-color: #ffe100d2;
+    font-size: 27px;
 }
 
-.footer td {
-    color: white;
+.kalender li:nth-child(even) { 
+    background-color: #dfd378
+}
+
+.kalender {
+    padding: 10px 13px 14px;
+    border: 3px solid #8f800eb4;
+    border-radius: 14px;
+    background-color: #faf5d2d2;
+    height: 275px;
+}
+
+.inschrijvingen {
+    padding: 10px 13px 14px;
+    border: 3px solid #8f800eb4;
+    border-radius: 14px;
+    background-color: #faf5d2d2;
+    height: 275px;
+}
+
+.inschrijvingen h2 { 
+    padding-left: 6px; 
+    margin-bottom: 0; 
+}
+
+.inschrijvingen p {
+    margin: 0 6px 15px;
+    line-height: 1.25;
+}
+
+.knop {
+    display: block;
     padding: 10px;
-    margin-left: auto;
-    margin-right: auto;
-    width: fit-content;
+    border-radius: 28px;
+    background-color: #ffe100d2;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    font-size: 27px;
 }
 
-.content {
-    padding: 20px;
+.knop:hover { 
+    filter: brightness(0.93); 
+}
+
+
+
+
+.footer {
+    padding: 15px;
+    background-color: #ffe100d2;
+    color: #2b2606b4;
     text-align: center;
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: sticky;
+    bottom: 0;
+    margin-top: auto;
+}
+
+
+
+
+@media (max-width: 800px) {
+    .menu { gap: 8px; padding: 0 8px; }
+    .logo { width: 100px; height: 140px; padding-top: 10px; }
+    .logo-mannetje { height: 78px; }
+    .logo-naam { width: 90px; }
+    .menu nav a { font-size: 17px; padding: 4px 6px; }
+    .banner { height: 240px; }
+    .content { grid-template-columns: 1fr; gap: 25px; padding: 50px 12px 25px; }
+    .kalender li { font-size: 19px; padding: 10px 16px; }
 }
