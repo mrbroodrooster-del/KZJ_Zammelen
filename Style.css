@@ -21,7 +21,15 @@ body {
     gap: 25px;
     height: 102px;
     padding: 0 23px;
-    background-color: #ffe100d2;
+    background-color: #fff903;
+}
+
+.vet {
+    font-weight: 700;
+}
+
+p {
+    font-size: 18px;
 }
 
 .welkom {
@@ -39,7 +47,7 @@ body {
     width: 204px;
     height: 272px;
     padding-top: 20px;
-    background-color: #ffe100d2;
+    background-color: #fff903;
     clip-path: polygon(0 0, 100% 0, 100% 81%, 50% 100%, 0 81%);   /* sorry but had to ask claude to do this one 😭 */
 }
 
@@ -71,7 +79,7 @@ body {
     font-size: 26px;
 }
 
-
+/* 67 */
 
 .banner {
     display: block;
@@ -95,9 +103,9 @@ body {
 h2 {
     margin: 0 0 10px;
     padding-left: 14px;
-    color: #8f800eb4;
+    color: #685545;
     font-family: 'Berlin Sans FB Demi', 'Berlin Sans FB', 'Fredoka', sans-serif;
-    font-size: 32px;
+    font-size: 35px;
     letter-spacing: 1px;
 }
 
@@ -107,6 +115,10 @@ h2 {
     padding: 0;
 }
 
+.kalenderMain {
+    text-align: center;
+}
+
 .kalender li {
     display: flex;
     justify-content: space-between;
@@ -114,12 +126,17 @@ h2 {
     margin-bottom: 14px;
     padding: 11px 32px 11px 14px;
     border-radius: 28px;
-    background-color: #ffe100d2;
+    background-color: #816c5b;
     font-size: 27px;
+    color: #f3e04f;
 }
 
 .kalender li:nth-child(even) { 
-    background-color: #dfd378
+    background-color: #f3e04f
+}
+
+.kalender li:nth-child(even) { 
+    color: #715e4e 
 }
 
 .kalender {
@@ -128,6 +145,31 @@ h2 {
     border-radius: 14px;
     background-color: #faf5d2d2;
     height: 275px;
+}
+
+
+
+.boxLeiding img {
+    width: 60%;
+    height: 60%;
+    object-fit: cover;
+    float: right;
+    border-radius: 14px;
+}
+
+.boxLeiding img:nth-child(even) {
+    width: 60%;
+    height: 60%;
+    object-fit: cover;
+    float: left;
+    border-radius: 14px;
+}
+
+.kalenderFull {
+    padding: 10px 13px 14px;
+    border: 3px solid #8f800eb4;
+    background-color: #faf5d2d2;
+    height: 675px;
 }
 
 .inschrijvingen {
@@ -159,6 +201,17 @@ h2 {
     font-size: 27px;
 }
 
+.knop2{
+    display: block;
+    padding: 10px;
+    border-radius: 28px;
+    background-color: #ffe100d2;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    font-size: 27px;
+}
+
 .knop:hover { 
     filter: brightness(0.93); 
 }
@@ -168,7 +221,7 @@ h2 {
 
 .footer {
     padding: 15px;
-    background-color: #ffe100d2;
+    background-color: #fff903;
     color: #2b2606b4;
     text-align: center;
     position: sticky;
